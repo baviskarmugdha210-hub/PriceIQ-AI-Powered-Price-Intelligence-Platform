@@ -1,0 +1,6 @@
+review_reason,count
+invalid_or_missing_price,10288
+suspicious_odometer,373
+high_price_manual_review,86
+suspicious_price_pattern,51
+possible_malformed_model,50

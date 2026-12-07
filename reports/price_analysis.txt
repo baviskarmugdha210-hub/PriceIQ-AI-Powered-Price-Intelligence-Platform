@@ -1,0 +1,38 @@
+Total records: 295451
+Non-numeric/missing prices: 0
+Zero or negative prices: 10288
+Valid positive prices: 285163
+
+PRICE PERCENTILES:
+0.010       500.000
+0.050      2500.000
+0.250      6950.000
+0.500     12995.000
+0.750     22995.000
+0.900     37995.000
+0.950     49999.000
+0.990     89995.000
+0.999    239989.218
+
+MOST EXPENSIVE 20 LISTINGS:
+ price_numeric   year manufacturer              model  odometer state
+  1.000000e+24 2001.0        mazda            protege  155000.0    ny
+  1.111111e+16 1991.0         ford              f-150   75430.0    oh
+  1.000000e+12 1950.0          gmc                NaN       NaN    ca
+  1.111111e+11 2017.0    chevrolet                NaN  109000.0    fl
+  1.111111e+10 2017.0          NaN                any 1111111.0    ny
+  1.111111e+09 1967.0    chevrolet                NaN  999999.0    al
+  1.000000e+09 2007.0          ram             2500hd  213500.0    mt
+  9.876543e+08 2012.0    chevrolet          silverado  222222.0    oh
+  9.876543e+08 2016.0    chevrolet     silverado 2500  239000.0    oh
+  9.876543e+08 2002.0          ram               3500   86946.0    ks
+  1.234568e+08 2003.0          gmc              c4500   57617.0    ny
+  1.234568e+08 2024.0    chevrolet          malibu lt   30316.0    oh
+  1.234568e+08 2020.0    chevrolet           sonic lt   85283.0    oh
+  1.234568e+08 2024.0    chevrolet          malibu lt   30316.0    oh
+  1.234568e+08 2020.0     cadillac                xt6  129945.0    oh
+  1.234568e+08 1978.0         ford    f 150 short bed 1234567.0    tx
+  1.234568e+08 1984.0         ford     f150 super cab 1234567.0    tx
+  1.234568e+08 2008.0    chevrolet     trailblazer lt  181041.0    wa
+  1.234565e+08 2022.0    chevrolet silverado 1500 ltz   89244.0    oh
+  1.111111e+08 1989.0    chevrolet      silverado obs  111111.0    tx

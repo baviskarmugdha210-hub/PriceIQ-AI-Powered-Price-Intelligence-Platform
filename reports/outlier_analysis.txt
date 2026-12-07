@@ -1,0 +1,98 @@
+PRICE THRESHOLD ANALYSIS
+
+Above $100,000: 1,762 listings
+Above $150,000: 680 listings
+Above $200,000: 424 listings
+Above $250,000: 264 listings
+Above $500,000: 86 listings
+Above $1,000,000: 71 listings
+
+LISTINGS ABOVE $500,000:
+
+       price   year  manufacturer                                                                                     model  odometer state
+1.000000e+24 2001.0         mazda                                                                                   protege  155000.0    ny
+1.111111e+16 1991.0          ford                                                                                     f-150   75430.0    oh
+1.000000e+12 1950.0           gmc                                                                                       NaN       NaN    ca
+1.111111e+11 2017.0     chevrolet                                                                                       NaN  109000.0    fl
+1.111111e+10 2017.0           NaN                                                                                       any 1111111.0    ny
+1.111111e+09 1967.0     chevrolet                                                                                       NaN  999999.0    al
+1.000000e+09 2007.0           ram                                                                                    2500hd  213500.0    mt
+9.876543e+08 2016.0     chevrolet                                                                            silverado 2500  239000.0    oh
+9.876543e+08 2012.0     chevrolet                                                                                 silverado  222222.0    oh
+9.876543e+08 2002.0           ram                                                                                      3500   86946.0    ks
+1.234568e+08 2020.0      cadillac                                                                                       xt6  129945.0    oh
+1.234568e+08 2024.0     chevrolet                                                                                 malibu lt   30316.0    oh
+1.234568e+08 2024.0     chevrolet                                                                                 malibu lt   30316.0    oh
+1.234568e+08 2020.0     chevrolet                                                                                  sonic lt   85283.0    oh
+1.234568e+08 1978.0          ford                                                                           f 150 short bed 1234567.0    tx
+1.234568e+08 2008.0     chevrolet                                                                            trailblazer lt  181041.0    wa
+1.234568e+08 1984.0          ford                                                                            f150 super cab 1234567.0    tx
+1.234568e+08 2003.0           gmc                                                                                     c4500   57617.0    ny
+1.234565e+08 2022.0     chevrolet                                                                        silverado 1500 ltz   89244.0    oh
+1.111111e+08 1989.0     chevrolet                                                                             silverado obs  111111.0    tx
+1.000000e+08 1972.0         mazda                                                                                       NaN    1000.0    ca
+1.234568e+07 2020.0          ford                                                                                 escape se  114031.0    oh
+1.234568e+07 2015.0          ford                                                                                    fusion  126234.0    oh
+1.111111e+07 2016.0         dodge                                                                                   journey   94000.0    tx
+9.999999e+06 1900.0           NaN                                                                                  anything   99999.0    ca
+9.999999e+06 2002.0        toyota                                                                                    tacoma  999999.0    ca
+9.999999e+06 2002.0        toyota                                                                                    tacoma  999999.0    ca
+9.999999e+06 2002.0        toyota                                                                                    tacoma  999999.0    ca
+9.999999e+06 2002.0        toyota                                                                                    tacoma  999999.0    ca
+9.999999e+06 2002.0        toyota                                                                                    tacoma  999999.0    ca
+9.999999e+06 2016.0     chevrolet                                                                                  corvette  111111.0    fl
+7.000000e+06 1902.0           NaN                                                                                      YUGO 7000000.0    pa
+5.771710e+06 2026.0           NaN KARZ N MORE Inc 915 TENNANT WAY SUITE A Hours Mon thru Fri 10 till 5 Sat 10 till 1 Sun Cl       NaN    wa
+5.771710e+06 2026.0           NaN                                                    KARZ N MORE Inc 3605771713 Longview Wa       NaN    wa
+5.771710e+06 2026.0           NaN KARZ N MORE Inc 915 TENNANT WAY SUITE A Hours Mon thru Fri 10 till 5 Sat 10 till 1 Sun Cl       NaN    wa
+5.771710e+06 2026.0           NaN KARZ N MORE Inc 915 TENNANT WAY SUITE A Hours Mon thru Fri 10 till 5 Sat 10 till 1 Sun Cl       NaN    or
+5.771710e+06 2026.0           NaN KARZ N MORE Inc 915 TENNANT WAY SUITE A Hours Mon thru Fri 10 till 5 Sat 10 till 1 Sun Cl       NaN    or
+5.771710e+06 2026.0           NaN                                          KARZ N MORE  3605771713   FOR OVER 40YRS IN LONG       NaN    or
+5.771710e+06 2026.0           NaN                                                    KARZ N MORE Inc 3605771713 Longview Wa       NaN    or
+5.771710e+06 2026.0           NaN                                          KARZ N MORE  3605771713   FOR OVER 40YRS IN LONG       NaN    or
+5.771710e+06 2026.0           NaN KARZ N MORE Inc 915 TENNANT WAY SUITE A Hours Mon thru Fri 10 till 5 Sat 10 till 1 Sun Cl       NaN    or
+5.771710e+06 2026.0           NaN                                                    KARZ N MORE Inc 3605771713 Longview Wa       NaN    or
+5.771710e+06 2026.0           NaN KARZ N MORE Inc 915 TENNANT WAY SUITE A Hours Mon thru Fri 10 till 5 Sat 10 till 1 Sun Cl       NaN    or
+5.771710e+06 2026.0           NaN                                                    KARZ N MORE Inc 3605771713 Longview Wa       NaN    or
+5.771710e+06 2026.0           NaN KARZ N MORE Inc 915 TENNANT WAY SUITE A Hours Mon thru Fri 10 till 5 Sat 10 till 1 Sun Cl       NaN    or
+5.771710e+06 2026.0           NaN KARZ N MORE Inc 915 TENNANT WAY SUITE A Hours Mon thru Fri 10 till 5 Sat 10 till 1 Sun Cl       NaN    or
+5.771710e+06 2026.0           NaN                                          KARZ N MORE  3605771713   FOR OVER 40YRS IN LONG       NaN    or
+5.771710e+06 2026.0           NaN                                                    KARZ N MORE Inc 3605771713 Longview Wa       NaN    or
+5.771710e+06 2026.0           NaN                                                    KARZ N MORE Inc 3605771713 Longview Wa       NaN    or
+5.771710e+06 2026.0           NaN                                          KARZ N MORE  3605771713   FOR OVER 40YRS IN LONG       NaN    or
+5.771710e+06 2026.0           NaN                                                    KARZ N MORE Inc 3605771713 Longview Wa       NaN    or
+5.771710e+06 2026.0           NaN KARZ N MORE Inc 915 TENNANT WAY SUITE A Hours Mon thru Fri 10 till 5 Sat 10 till 1 Sun Cl       NaN    or
+5.771710e+06 2026.0           NaN                                          KARZ N MORE  3605771713   FOR OVER 40YRS IN LONG       NaN    or
+5.771710e+06 2026.0           NaN                                          KARZ N MORE  3605771713   FOR OVER 40YRS IN LONG       NaN    or
+5.771710e+06 2026.0           NaN                                                    KARZ N MORE Inc 3605771713 Longview Wa       NaN    or
+5.771710e+06 2026.0           NaN                                          KARZ N MORE  3605771713   FOR OVER 40YRS IN LONG       NaN    or
+5.771710e+06 2026.0           NaN KARZ N MORE Inc 915 TENNANT WAY SUITE A Hours Mon thru Fri 10 till 5 Sat 10 till 1 Sun Cl       NaN    wa
+5.771710e+06 2026.0           NaN                                                    KARZ N MORE Inc 3605771713 Longview Wa       NaN    wa
+5.771710e+06 2026.0           NaN                                                    KARZ N MORE Inc 3605771713 Longview Wa       NaN    wa
+5.771710e+06 2026.0           NaN KARZ N MORE Inc 915 TENNANT WAY SUITE A Hours Mon thru Fri 10 till 5 Sat 10 till 1 Sun Cl       NaN    wa
+5.771710e+06 2026.0           NaN KARZ N MORE Inc 915 TENNANT WAY SUITE A Hours Mon thru Fri 10 till 5 Sat 10 till 1 Sun Cl       NaN    or
+5.771710e+06 2026.0           NaN                                                    KARZ N MORE Inc 3605771713 Longview Wa       NaN    or
+2.798980e+06 2020.0           NaN                                                                          LAMBORGHINI SIAN     513.0    ca
+2.798980e+06 2020.0           NaN                                                                          LAMBORGHINI SIAN     513.0    fl
+1.599980e+06 2021.0           NaN                                                        LAMBORGHINI AVENTADOR SVJ ROADSTER    7291.0    ca
+1.399980e+06 2021.0           NaN                                                        LAMBORGHINI AVENTADOR SVJ ROADSTER    7291.0    fl
+1.399980e+06 2021.0           NaN                                                        LAMBORGHINI AVENTADOR SVJ ROADSTER    7291.0    ca
+1.236456e+06 2019.0          ford                                                                             edge titanium  111293.0    oh
+1.111111e+06 1985.0     chevrolet                                                                                 el camino  123456.0    oh
+1.095000e+06 2026.0           NaN                                                           24395 TELEGRAPH RD SOUTH OF 696 1195000.0    mi
+1.095000e+06 2026.0           NaN                                                           24395 TELEGRAPH RD SOUTH OF 696 1195000.0    mi
+1.000000e+06 1981.0           NaN                                                                                 El Camino      50.0    co
+1.000000e+06 2014.0         dodge                                                                                 tradesman  247000.0    az
+9.999990e+05 2022.0        toyota                                                                                     camry  114000.0    or
+7.990000e+05 2024.0 mercedes-benz                                                                                  amg g 63     656.0    fl
+7.000000e+05 2006.0          ford                                                                                        gt    2500.0    nv
+7.000000e+05 2006.0          ford                                                                                        gt    2500.0    ca
+6.543210e+05 1949.0       mercury                                                                                       NaN 1111111.0    ri
+5.899800e+05 2022.0       ferrari                                                                                 f8 spider    8767.0    fl
+5.899800e+05 2022.0       ferrari                                                                                 f8 spider    8767.0    tx
+5.609000e+05 2026.0           NaN                                                                      rolls-royce cullinan     747.0    fl
+5.555550e+05 1970.0           NaN                                                                             plymouth cuda  555555.0    co
+5.499800e+05 2018.0       ferrari                                                                             812 superfast    9900.0    tx
+5.499800e+05 2018.0       ferrari                                                                             812 superfast    9900.0    fl
+5.379910e+05 2022.0           NaN                                                                   Lamborghini Huracan STO   26233.0    az
+5.250000e+05 2025.0           NaN                                                                      rolls-royce cullinan    9717.0    fl
