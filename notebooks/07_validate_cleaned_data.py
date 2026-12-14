@@ -36,3 +36,4 @@ columns = [
 print(df[columns].isna().sum())
 
 print("\nVALIDATION COMPLETED")
+ 

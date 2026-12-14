@@ -1,0 +1,63 @@
+PRICEIQ DATA QUALITY AUDIT
+=======================================================
+Audit date: 2026-12-14 18:22:52
+Dataset: data\processed\vehicles_cleaned.csv
+
+DATASET OVERVIEW
+-------------------------------------------------------
+Total records: 285,081
+Total columns: 41
+
+QUALITY CHECKS
+-------------------------------------------------------
+Missing prices: 0
+Zero or negative prices: 0
+Duplicate IDs: 0
+Invalid vehicle years: 0
+Negative odometer readings: 0
+Odometers above 1 million: 234
+Listings above $500,000: 21
+
+PRICE DISTRIBUTION
+-------------------------------------------------------
+count    2.850810e+05
+mean     1.834854e+04
+std      2.250963e+04
+min      1.000000e+00
+25%      6.950000e+03
+50%      1.299500e+04
+75%      2.299500e+04
+90%      3.798500e+04
+95%      4.999700e+04
+99%      8.990000e+04
+max      2.798980e+06
+
+TOP MISSING-VALUE COLUMNS
+-------------------------------------------------------
+          Column  Missing Count  Missing Percentage
+            size         285081              100.00
+          county         285081              100.00
+other_attributes         281324               98.68
+ monthly_payment         279154               97.92
+    updated_date         173042               60.70
+       condition         128658               45.13
+  address_street         128544               45.09
+             VIN         117475               41.21
+       cylinders          76662               26.89
+     paint_color          71732               25.16
+           drive          67353               23.63
+            type          15415                5.41
+    manufacturer          10466                3.67
+    title_status           6632                2.33
+   address_state           4310                1.51
+
+GENERATED FILES
+-------------------------------------------------------
+reports\data_quality_audit.txt
+reports\data_quality_missing_values.csv
+reports\data_quality_expensive_review.csv
+
+AUDIT RESULT
+-------------------------------------------------------
+PASS: No critical price, ID or mileage issues found.
+Note: Unusual years, high mileage, expensive vehicles and missing values require contextual review.
