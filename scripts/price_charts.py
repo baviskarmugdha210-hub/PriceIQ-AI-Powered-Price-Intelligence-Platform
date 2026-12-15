@@ -15,13 +15,11 @@ for chunk in pd.read_csv(
         chunk["price"], errors="coerce"
     )
 
-    # Remove only zero and negative prices
     prices = prices[prices > 0].dropna()
     price_data.append(prices)
 
 prices = pd.concat(price_data, ignore_index=True)
 
-# Log-scale price distribution
 bins = np.logspace(
     np.log10(prices.min()),
     np.log10(prices.max()),

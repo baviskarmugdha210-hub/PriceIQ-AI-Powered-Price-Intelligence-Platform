@@ -3,9 +3,6 @@ import pandas as pd
 from pathlib import Path
 from datetime import datetime
 
-# --------------------------------------------------
-# PATHS AND SETTINGS
-# --------------------------------------------------
 
 INPUT = Path("data/processed/vehicles_cleaned.csv")
 REPORT_DIR = Path("reports")
@@ -18,9 +15,6 @@ EXPENSIVE_PRICE_LIMIT = 500_000
 MIN_VALID_YEAR = 1886
 MAX_VALID_YEAR = datetime.now().year + 1
 
-# --------------------------------------------------
-# LOAD DATA
-# --------------------------------------------------
 
 if not INPUT.exists():
     raise FileNotFoundError(
@@ -34,9 +28,6 @@ df = pd.read_csv(INPUT, low_memory=False)
 total_rows = len(df)
 total_columns = len(df.columns)
 
-# --------------------------------------------------
-# DATA QUALITY CHECKS
-# --------------------------------------------------
 
 price = pd.to_numeric(df["price"], errors="coerce")
 year = pd.to_numeric(df["year"], errors="coerce")
@@ -68,10 +59,6 @@ high_mileage = int(
 expensive_mask = price > EXPENSIVE_PRICE_LIMIT
 expensive_count = int(expensive_mask.sum())
 
-# --------------------------------------------------
-# MISSING VALUE ANALYSIS
-# --------------------------------------------------
-
 missing_values = pd.DataFrame({
     "Column": df.columns,
     "Missing Count": df.isna().sum().values,
@@ -89,10 +76,6 @@ missing_values.to_csv(
     MISSING_REPORT,
     index=False,
 )
-
-# --------------------------------------------------
-# EXPENSIVE VEHICLE REVIEW
-# --------------------------------------------------
 
 review_columns = [
     "id",
@@ -119,17 +102,10 @@ expensive_vehicles.to_csv(
     index=False,
 )
 
-# --------------------------------------------------
-# PRICE STATISTICS
-# --------------------------------------------------
 
 price_statistics = price.describe(
     percentiles=[0.25, 0.50, 0.75, 0.90, 0.95, 0.99]
 )
-
-# --------------------------------------------------
-# GENERATE AUDIT REPORT
-# --------------------------------------------------
 
 report = []
 
@@ -175,8 +151,6 @@ report.append(str(MISSING_REPORT))
 report.append(str(EXPENSIVE_REPORT))
 report.append("")
 
-# Basic quality status. High prices and missing values
-# are reported, not automatically treated as failures.
 critical_issues = (
     missing_prices
     + invalid_prices
@@ -204,9 +178,6 @@ TEXT_REPORT.write_text(
     encoding="utf-8",
 )
 
-# --------------------------------------------------
-# DISPLAY RESULTS
-# --------------------------------------------------
 
 print("\n".join(report))
 

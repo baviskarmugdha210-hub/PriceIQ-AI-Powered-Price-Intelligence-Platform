@@ -3,7 +3,6 @@
 df = pd.read_csv("reports/price_candidates.csv")
 
 print("\nSUSPICIOUS PRICE LISTINGS")
-print("-------------------------")
 
 suspicious = df[
     df["review_reason"].str.contains(
@@ -17,7 +16,6 @@ print(suspicious[
 ].to_string(index=False))
 
 print("\nPOSSIBLE MALFORMED MODELS")
-print("-------------------------")
 
 malformed = df[
     df["review_reason"].str.contains(

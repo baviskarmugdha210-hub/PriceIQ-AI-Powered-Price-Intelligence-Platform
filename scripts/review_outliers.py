@@ -1,5 +1,4 @@
-﻿
-import pandas as pd
+﻿import pandas as pd
 
 INPUT_FILE = "data/processed/vehicles_cleaned.csv"
 OUTPUT_FILE = "reports/expensive_listings.csv"
@@ -7,7 +6,6 @@ OUTPUT_FILE = "reports/expensive_listings.csv"
 # Load cleaned dataset
 df = pd.read_csv(INPUT_FILE)
 
-# Select listings above $500,000
 expensive = df[df["price"] > 500000].copy()
 
 # Sort from highest to lowest price

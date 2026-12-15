@@ -6,7 +6,6 @@ file_path = "data/processed/vehicles_cleaned.csv"
 df = pd.read_csv(file_path)
 
 print("\nCLEANED DATASET VALIDATION")
-print("--------------------------")
 
 print("Total records:", len(df))
 print("Total columns:", len(df.columns))

@@ -5,7 +5,6 @@ file_path = "reports/price_candidates.csv"
 df = pd.read_csv(file_path)
 
 print("\nPRICE REVIEW SUMMARY")
-print("--------------------")
 
 # Count each review reason
 reason_counts = (

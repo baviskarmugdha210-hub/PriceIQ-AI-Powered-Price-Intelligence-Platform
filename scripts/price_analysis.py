@@ -1,5 +1,4 @@
-﻿
-import pandas as pd
+﻿import pandas as pd
 
 file_path = "data/raw/vehicles.csv"
 chunksize = 50000
@@ -35,10 +34,8 @@ for chunk in pd.read_csv(
         ]
     )
 
-# Combine price values (only one column, not the full dataset)
 all_prices = pd.concat(price_data, ignore_index=True)
 
-# Calculate price percentiles
 percentiles = all_prices.quantile(
     [0.01, 0.05, 0.25, 0.50, 0.75, 0.90, 0.95, 0.99, 0.999]
 )
@@ -47,7 +44,6 @@ top_20 = (
     pd.concat(top_listings)
     .nlargest(20, "price_numeric")
 )
-
 with open("reports/price_summary.txt", "w", encoding="utf-8") as f:
 
     f.write(f"Total records: {total_rows}\n")
