@@ -1,4 +1,4 @@
-
+﻿
 import pandas as pd
 
 file_path = "data/raw/vehicles.csv"
@@ -48,7 +48,7 @@ top_20 = (
     .nlargest(20, "price_numeric")
 )
 
-with open("reports/price_analysis.txt", "w", encoding="utf-8") as f:
+with open("reports/price_summary.txt", "w", encoding="utf-8") as f:
 
     f.write(f"Total records: {total_rows}\n")
     f.write(f"Non-numeric/missing prices: {non_numeric_prices}\n")
@@ -62,4 +62,5 @@ with open("reports/price_analysis.txt", "w", encoding="utf-8") as f:
     f.write(top_20.to_string(index=False))
 
 print("Price analysis completed!")
-print("Open reports/price_analysis.txt")
+print("Open reports/price_summary.txt")
+

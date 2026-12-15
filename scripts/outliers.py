@@ -1,4 +1,4 @@
-import pandas as pd
+﻿import pandas as pd
 import re
 
 file_path = "data/raw/vehicles.csv"
@@ -106,11 +106,11 @@ else:
     result = pd.DataFrame()
 
 result.to_csv(
-    "reports/price_review_candidates.csv",
+    "reports/price_candidates.csv",
     index=False
 )
 
 print("Price review completed!")
 print(f"Flagged listings: {len(result):,}")
-print("Report saved: reports/price_review_candidates.csv")
+print("Report saved: reports/price_candidates.csv")
 print("Original dataset has not been modified.")

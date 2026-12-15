@@ -1,6 +1,6 @@
-import pandas as pd
+﻿import pandas as pd
 
-df = pd.read_csv("reports/price_review_candidates.csv")
+df = pd.read_csv("reports/price_candidates.csv")
 
 print("\nSUSPICIOUS PRICE LISTINGS")
 print("-------------------------")

@@ -1,4 +1,4 @@
-
+﻿
 import pandas as pd
 from pathlib import Path
 from datetime import datetime
@@ -10,9 +10,9 @@ from datetime import datetime
 INPUT = Path("data/processed/vehicles_cleaned.csv")
 REPORT_DIR = Path("reports")
 
-TEXT_REPORT = REPORT_DIR / "data_quality_audit.txt"
-MISSING_REPORT = REPORT_DIR / "data_quality_missing_values.csv"
-EXPENSIVE_REPORT = REPORT_DIR / "data_quality_expensive_review.csv"
+TEXT_REPORT = REPORT_DIR / "data_audit.txt"
+MISSING_REPORT = REPORT_DIR / "missing_data.csv"
+EXPENSIVE_REPORT = REPORT_DIR / "expensive_review.csv"
 
 EXPENSIVE_PRICE_LIMIT = 500_000
 MIN_VALID_YEAR = 1886
@@ -211,3 +211,4 @@ TEXT_REPORT.write_text(
 print("\n".join(report))
 
 print("\nAudit completed successfully.")
+

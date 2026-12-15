@@ -1,11 +1,11 @@
 PRICEIQ DATA QUALITY AUDIT
 =======================================================
-Audit date: 2026-12-14 18:22:52
+Audit date: 2026-12-15 16:30:59
 Dataset: data\processed\vehicles_cleaned.csv
 
 DATASET OVERVIEW
 -------------------------------------------------------
-Total records: 285,081
+Total records: 285,076
 Total columns: 41
 
 QUALITY CHECKS
@@ -15,14 +15,14 @@ Zero or negative prices: 0
 Duplicate IDs: 0
 Invalid vehicle years: 0
 Negative odometer readings: 0
-Odometers above 1 million: 234
-Listings above $500,000: 21
+Odometers above 1 million: 200
+Listings above $500,000: 16
 
 PRICE DISTRIBUTION
 -------------------------------------------------------
-count    2.850810e+05
-mean     1.834854e+04
-std      2.250963e+04
+count    2.850760e+05
+mean     1.833186e+04
+std      2.214453e+04
 min      1.000000e+00
 25%      6.950000e+03
 50%      1.299500e+04
@@ -35,27 +35,27 @@ max      2.798980e+06
 TOP MISSING-VALUE COLUMNS
 -------------------------------------------------------
           Column  Missing Count  Missing Percentage
-            size         285081              100.00
-          county         285081              100.00
-other_attributes         281324               98.68
- monthly_payment         279154               97.92
-    updated_date         173042               60.70
+            size         285076              100.00
+          county         285076              100.00
+other_attributes         281319               98.68
+ monthly_payment         279149               97.92
+    updated_date         173039               60.70
        condition         128658               45.13
-  address_street         128544               45.09
-             VIN         117475               41.21
+  address_street         128542               45.09
+             VIN         117470               41.21
        cylinders          76662               26.89
-     paint_color          71732               25.16
-           drive          67353               23.63
-            type          15415                5.41
-    manufacturer          10466                3.67
+     paint_color          71731               25.16
+           drive          67351               23.63
+            type          15413                5.41
+    manufacturer          10463                3.67
     title_status           6632                2.33
    address_state           4310                1.51
 
 GENERATED FILES
 -------------------------------------------------------
-reports\data_quality_audit.txt
-reports\data_quality_missing_values.csv
-reports\data_quality_expensive_review.csv
+reports\data_audit.txt
+reports\missing_data.csv
+reports\expensive_review.csv
 
 AUDIT RESULT
 -------------------------------------------------------

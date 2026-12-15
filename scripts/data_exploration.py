@@ -1,4 +1,4 @@
-
+﻿
 import pandas as pd
 
 file_path = "data/raw/vehicles.csv"
@@ -44,7 +44,7 @@ for chunk in pd.read_csv(
         price_max = max(price_max, prices.max())
 
 # Save report
-with open("reports/eda_quality_report.txt", "w", encoding="utf-8") as f:
+with open("reports/data_quality.txt", "w", encoding="utf-8") as f:
 
     f.write(f"TOTAL RECORDS: {total_rows}\n")
     f.write(f"DUPLICATE IDs: {duplicate_ids}\n")
@@ -66,4 +66,5 @@ with open("reports/eda_quality_report.txt", "w", encoding="utf-8") as f:
         f.write(f"Average price: {price_sum / price_count:.2f}\n")
 
 print("EDA quality report generated successfully!")
-print("Open reports/eda_quality_report.txt")
+print("Open reports/data_quality.txt")
+

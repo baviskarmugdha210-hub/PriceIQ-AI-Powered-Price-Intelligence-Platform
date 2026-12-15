@@ -1,8 +1,8 @@
-
+﻿
 import pandas as pd
 
 INPUT_FILE = "data/processed/vehicles_cleaned.csv"
-OUTPUT_FILE = "reports/remaining_expensive_listings.csv"
+OUTPUT_FILE = "reports/expensive_listings.csv"
 
 # Load cleaned dataset
 df = pd.read_csv(INPUT_FILE)
@@ -64,3 +64,4 @@ expensive[columns].to_csv(
 print("\nInspection completed!")
 print(f"Report saved to: {OUTPUT_FILE}")
 print("No dataset records were modified.")
+
