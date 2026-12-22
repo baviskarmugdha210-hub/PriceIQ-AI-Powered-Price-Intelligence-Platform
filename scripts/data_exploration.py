@@ -1,5 +1,4 @@
-﻿
-import pandas as pd
+﻿import pandas as pd
 
 file_path = "data/raw/vehicles.csv"
 chunksize = 50000
