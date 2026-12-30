@@ -1,6 +1,6 @@
 PRICEIQ MODEL EVALUATION
 ------------------------
 Test records: 40,881
-MAE: $4,079.50
-RMSE: $9,220.28
-R-squared: 0.7749
+MAE: $4,084.81
+RMSE: $9,377.80
+R-squared: 0.7672

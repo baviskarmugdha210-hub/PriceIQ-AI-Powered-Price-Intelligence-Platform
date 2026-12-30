@@ -18,7 +18,7 @@ CATEGORICAL = [
 
 NUMERICAL = [
     "odometer", "image_count", "delivery_available",
-    "listing_year", "vehicle_age",
+    "vehicle_age", "manufacturer_unknown", "model_unknown",
 ]
 
 
@@ -90,3 +90,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+

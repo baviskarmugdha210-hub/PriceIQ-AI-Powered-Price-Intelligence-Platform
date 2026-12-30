@@ -15,6 +15,18 @@ NUMERICAL = [
     "odometer", "image_count", "delivery_available",
 ]
 
+RECOVERY = {
+    "freightliner": ["freightliner"],
+    "isuzu": ["isuzu"],
+    "international": ["international"],
+    "maserati": ["maserati"],
+    "hummer": ["hummer"],
+    "scion": ["scion"],
+    "polestar": ["polestar"],
+    "kenworth": ["kenworth"],
+    "oldsmobile": ["oldsmobile"],
+}
+
 
 def main():
     print("Loading cleaned vehicle dataset...")
@@ -38,7 +50,6 @@ def main():
         "vehicle_age"
     ] = pd.NA
 
-    # Standardize categorical features.
     for column in CATEGORICAL:
         df[column] = (
             df[column]
@@ -48,7 +59,26 @@ def main():
             .replace("", pd.NA)
         )
 
-    # Add missing vehicle identity indicators.
+    # Recover clearly identifiable manufacturers from model names.
+    unknown = df["manufacturer"].isna() | (
+        df["manufacturer"] == "unknown"
+    )
+    model_lower = df["model"].fillna("").astype(str).str.lower()
+
+    recovered = 0
+
+    for brand, keywords in RECOVERY.items():
+        match = pd.Series(False, index=df.index)
+
+        for keyword in keywords:
+            match |= model_lower.str.contains(
+                keyword, regex=False, na=False
+            )
+
+        recover_mask = unknown & match
+        recovered += int(recover_mask.sum())
+        df.loc[recover_mask, "manufacturer"] = brand
+
     df["manufacturer_unknown"] = (
         df["manufacturer"].isna()
     ).astype("int8")
@@ -79,8 +109,8 @@ def main():
     print("\nFEATURE PREPARATION COMPLETED")
     print(f"Original records: {original_rows:,}")
     print(f"Prepared records: {len(df):,}")
-    print(f"Features: {len(df.columns) - 1}")
-    print(f"Unknown manufacturers: {int(df['manufacturer_unknown'].sum()):,}")
+    print(f"Manufacturers recovered: {recovered:,}")
+    print(f"Unknown manufacturers remaining: {int(df['manufacturer_unknown'].sum()):,}")
     print(f"Unknown models: {int(df['model_unknown'].sum()):,}")
     print(f"Output: {OUTPUT}")
     print("\nPrepared columns:")

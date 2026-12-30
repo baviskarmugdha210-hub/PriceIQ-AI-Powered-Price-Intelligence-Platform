@@ -1,0 +1,6 @@
+PRICEIQ - GROUPED EVALUATION
+Training records: 163,409
+Test records: 40,992
+MAE: $3,947.02
+RMSE: $9,243.91
+R-squared: 0.7632
